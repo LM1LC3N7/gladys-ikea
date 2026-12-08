@@ -94,3 +94,5 @@ Tout reste sur votre réseau : l'intégration ne parle qu'à votre passerelle,
 directement. L'accès donné par le hub (DIRIGERA) ou la clé donnée par la
 passerelle (TRÅDFRI) sont conservés par Gladys, jamais affichés dans
 l'interface ni écrits dans les journaux.
+
+IKEA et son logo sont des marques de Inter IKEA Systems B.V., tout comme DIRIGERA, TRÅDFRI et les noms de produits, cités ici seulement pour nommer les produits compatibles. Cette intégration est non officielle, sans lien avec Inter IKEA Systems B.V. ni approuvée par Inter IKEA Systems B.V.

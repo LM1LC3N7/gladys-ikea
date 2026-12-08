@@ -87,3 +87,5 @@ Everything stays on your network: the integration only talks to your gateway,
 directly. The access given by the hub (DIRIGERA) or the key given by the
 gateway (TRÅDFRI) is stored by Gladys, never shown in the interface and never
 written in the logs.
+
+IKEA and its logo are trademarks of Inter IKEA Systems B.V., as are DIRIGERA, TRÅDFRI and the product names, used here only to name the compatible products. This integration is unofficial and is not affiliated with, endorsed or sponsored by Inter IKEA Systems B.V.

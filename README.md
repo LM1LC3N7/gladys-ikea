@@ -76,8 +76,7 @@ integration follows without copying their code:
 - [`node-coap-client`](https://github.com/AlCalzone/node-coap-client) by
   AlCalzone (MIT), the CoAP/DTLS client used at runtime.
 
-IKEA, DIRIGERA, TRÅDFRI and the product names are trademarks of Inter IKEA
-Systems B.V., used here only to name the compatible products.
+IKEA and its logo are trademarks of Inter IKEA Systems B.V., as are DIRIGERA, TRÅDFRI and the product names, used here only to name the compatible products. This integration is unofficial and is not affiliated with, endorsed or sponsored by Inter IKEA Systems B.V.
 
 ## Releasing
 

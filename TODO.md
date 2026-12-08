@@ -45,6 +45,8 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- 2026-12-08 — Logo: permitted; IKEA logo of https://www.ikea.com/global/en/ (https://www.ikea.com/global/assets/logos/brand/ikea.svg, copied as is to assets/logo.svg); the terms read (https://www.ikea.com/us/en/customer-service/terms-conditions/, section 2) are a general ban on copying the site content and images, not a clause aimed at the logo or the marks; no brand or press page found; holder read in the footer: © Inter IKEA Systems B.V.
+
 - Forum: no dedicated topic for this integration, ever, and no post from
   this module's work. Once the 10 claimed modules are published, one recap
   message goes to the general thread (/t/10385), posted by the main session;
