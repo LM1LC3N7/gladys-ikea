@@ -14,6 +14,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.4] - 2026-12-08
+
 ## [0.1.3] - 2026-10-23
 
 ## [0.1.2] - 2026-10-17
@@ -51,7 +53,8 @@ the notes of the version's GitHub Release.
   the TRÅDFRI gateway" buttons.
 - States within the Gladys rate limit, measurements spaced by 10 seconds.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-ikea/compare/v0.1.3...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-ikea/compare/v0.1.4...HEAD
+[0.1.4]: https://github.com/LM1LC3N7/gladys-ikea/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/LM1LC3N7/gladys-ikea/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-ikea/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-ikea/releases/tag/v0.1.1
